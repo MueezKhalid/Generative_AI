@@ -31,3 +31,7 @@ response = client.models.generate_content(
     contents = "what is generative AI?"
 )
 print(response.text)
+print(response.model_version)
+print(response.response_id)
+print(response.candidates)
+print(response.usage_metadata)
